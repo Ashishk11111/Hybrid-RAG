@@ -1,0 +1,51 @@
+# --- Core LangChain Ecosystem ---
+langchain
+langchain-core
+langchain-community
+langchain-ollama
+langchain-chroma
+langserve
+langgraph
+langsmith
+
+# --- Vector & Graph RAG Components ---
+chromadb
+neo4j
+langchain-neo4j
+
+# --- Document Loading & Processing ---
+pypdf
+tavily-python
+spacy
+
+# --- Web Framework & Server ---
+fastapi[standard]
+uvicorn
+python-multipart
+pydantic
+pydantic-settings
+
+# --- Frontend / UI ---
+streamlit
+
+# --- Development & Testing ---
+pytest
+IPython
+ipykernel
+
+# --- Metrics & Monitoring ---
+mlflow
+dagshub
+rouge-score
+nltk
+sacrebleu
+sentence-transformers
+bert-score
+
+# --- Utilities ---
+numpy
+pandas
+scikit-learn
+
+# --- CORS (for React ↔ FastAPI) ---
+fastapi-cors
